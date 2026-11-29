@@ -1,0 +1,9 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: 20
+run:
+  scriptName: ""
+  command: npx peerjs --port 80 --path /myapp --proxied true
+  containerPort: 80
