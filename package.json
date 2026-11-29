@@ -1,0 +1,10 @@
+{
+  "name": "peer-server",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "peerjs --port $PORT --path /myapp"
+  },
+  "dependencies": {
+    "peer": "^1.0.0"
+  }
+}
